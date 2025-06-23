@@ -98,7 +98,7 @@ At this point, your SBOMBastic deployment is up and running successfully. You're
 ---
 
 ## Run a Scan
-In this guide, you’ll learn how to create a registry source and trigger an automated scan.
+In this section, you’ll learn how to create a registry source and trigger an automated scan.
 
 ### Prepare a `registry.yaml` file
 Before running a scan, you need to define a `Registry` custom resource for SBOMbastic to fetch images.
@@ -163,7 +163,7 @@ These fields are useful when filtering resources with `kubectl get --field-selec
 
 | Field         | Type   | Description                                                                               |
 | ------------- | ------ | ----------------------------------------------------------------------------------------- |
-| `registry`    | string | Logical name of the registry (for internal use or grouping).                              |
+| `registry`    | string | Name of the Registry object.                                                              |
 | `registryURI` | string | Full URI of the registry where the image is hosted. Example: `registry-1.docker.io:5000`. |
 | `repository`  | string | The image repository path. Example: `rancher/sbombastic`.                                 |
 | `tag`         | string | The image tag. Example: `latest`, `v1.2.3`.                                               |
