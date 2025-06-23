@@ -163,7 +163,7 @@ These fields are useful when filtering resources with `kubectl get --field-selec
 
 | Field         | Type   | Description                                                                               |
 | ------------- | ------ | ----------------------------------------------------------------------------------------- |
-| `registry`    | string | Name of the Registry object.                                                              |
+| `registry`    | string | Name of the `Registry` object.                                                            |
 | `registryURI` | string | Full URI of the registry where the image is hosted. Example: `registry-1.docker.io:5000`. |
 | `repository`  | string | The image repository path. Example: `rancher/sbombastic`.                                 |
 | `tag`         | string | The image tag. Example: `latest`, `v1.2.3`.                                               |
