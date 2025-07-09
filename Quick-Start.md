@@ -218,6 +218,16 @@ kubectl describe sbom -n default <report-name>
 kubectl describe vulnerabilityreport -n default <report-name>
 ```
 
+### How to remove CRDs manually (Cluster-Admin only)
+> ⚠️ Warning:  Make sure you have backed up any important data before proceeding!
+
+```bash
+# Example: delete the 'registries' CRD and all associated CRs
+kubectl delete crd registries.sbombastic.rancher.io
+```
+After running the command, the Kubernetes will drop the CRD and all its CR objects.
+If your PVC use a Retain Policy, the underlying data on the disk will still remain, otherwise the PVCs/PVs will be cleaned up.
+
 ### ✅ Summary
 With this approach, you can confidently query SBOMbastic resources using real-world metadata -- no need to memorize long hashes.
 
