@@ -126,14 +126,9 @@ spec:
 kubectl apply -f registry.yaml
 ```
 
-Here’s an improved and more polished version of your section:
-
-
-### Create a ScanJob CR
+### Prepare a `scan-job.yaml`
 
 The `ScanJob` CR tells SBOMbastic which registry to scan.
-
-#### 📄 Example: `scan-job.yaml`
 
 ```yaml
 apiVersion: sbombastic.rancher.io/v1alpha1
@@ -143,6 +138,11 @@ metadata:
   namespace: default
 spec:
   registry: test-registry
+```
+
+### Create a ScanJob CR
+```bash
+kubectl apply -f registry.yaml
 ```
 
 ### Wait for Results
