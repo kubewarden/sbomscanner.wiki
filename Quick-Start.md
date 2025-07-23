@@ -33,6 +33,11 @@ helm install cert-manager jetstack/cert-manager \
   --namespace cert-manager \
   --create-namespace
 ```
+Or simply run
+```
+kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.18.2/cert-manager.yaml
+```
+
 > 🧠 For more information on configuring cert-manager, please visit the [cert-manager documentation](https://cert-manager.io/docs/installation/)
 
 ---
@@ -119,6 +124,25 @@ spec:
 
 ```bash
 kubectl apply -f registry.yaml
+```
+
+Here’s an improved and more polished version of your section:
+
+
+### Create a ScanJob CR
+
+The `ScanJob` CR tells SBOMbastic which registry to scan.
+
+#### 📄 Example: `scan-job.yaml`
+
+```yaml
+apiVersion: sbombastic.rancher.io/v1alpha1
+kind: ScanJob
+metadata:
+  name: test-scanjob
+  namespace: default
+spec:
+  registry: test-registry
 ```
 
 ### Wait for Results
