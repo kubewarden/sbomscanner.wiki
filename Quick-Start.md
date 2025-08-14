@@ -116,6 +116,7 @@ metadata:
   namespace: default
 spec:
   uri: ghcr.io
+  scanInterval: 1h
   repositories:
     - rancher-sandbox/sbombastic/test-assets/golang
 ```
